@@ -1,4 +1,4 @@
-# EduSphere4 Workshop
+# Workshop
 
 A PHP and MySQL web app for my Full Stack Development module.
 
